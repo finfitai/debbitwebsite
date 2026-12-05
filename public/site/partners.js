@@ -48,7 +48,6 @@ f.addEventListener('submit',function(e){
     'Professional body: '+(val('fBody')||'-'),
     'Business clients served: '+val('fClients'),
     'Path: '+val('fPath'),
-    'Rules may restrict commission, show the non-commission path: '+($('fRules').checked?'Yes':'No'),
     '',
     val('fMsg')||'(no message)'
   ].join('\n');
